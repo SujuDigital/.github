@@ -8,31 +8,69 @@
 
 ## About
 
-Suju Digital is a digital solutions company helping businesses build, improve, and grow their online presence.
+Founded in 2018, Suju Digital helps businesses turn ideas into useful digital experiences and build a stronger online presence. We bring development, design, and digital marketing together to support businesses from early planning through launch and continued growth.
 
-Founded in 2018, we bring together development, design, and digital marketing to create useful digital experiences and solve real business needs.
+Based in Gorakhpur, India, we work with businesses across different industries and support clients worldwide.
 
 ## What We Do
 
-We work across websites, mobile applications, e-commerce, custom software, design, and digital marketing.
+We work across digital products, business software, design, and online growth. Projects may start with a new idea, an existing system that needs improvement, or a business challenge that calls for a purpose-built solution.
 
-Some projects begin with a new idea. Others begin with an existing product or a business challenge that needs a practical solution.
+### Websites and E-commerce
 
-Our work includes website and app development, CRM and ERP systems, UI/UX and brand design, SEO, content and digital marketing, and analytics.
+We design and develop responsive, SEO-friendly websites and online stores. This includes business websites, WordPress sites, custom web applications, product and campaign landing pages, and e-commerce experiences with payment integration.
 
-## On GitHub
+### Mobile Applications
 
-This organization is where we publish and maintain some of the technology we build.
+We build Android and iOS applications around the needs of a business and its users, with attention to clear user journeys, useful features, and a consistent interface.
 
-Here you will find projects developed by Suju Digital, including software, tools, experiments, utilities, and other work that we choose to share.
+### Custom Software
 
-Each repository has its own purpose, with project details and development information maintained alongside it.
+We develop business-specific software such as SaaS applications, CRM and ERP systems, and workflow automation tools. These systems can bring day-to-day operations, information, and processes into one place.
 
-## Explore
+### Design and Brand Identity
 
-[Website](https://sujudigital.com/) · [Services](https://sujudigital.com/services.php) · [Portfolio](https://sujudigital.com/portfolio.php) · [Contact](https://sujudigital.com/contact-us.php)
+We create UI/UX designs, prototypes, graphic assets, logos, and brand identity systems. Our design work covers research, interface structure, visual direction, and production-ready handoff materials.
 
-Email: [info@sujudigital.com](mailto:info@sujudigital.com)
+### Digital Marketing and Analytics
+
+We help businesses reach and understand their audiences through SEO, local SEO, content and social media marketing, digital advertising, and data analytics. Campaigns and content are shaped around business goals and measured performance.
+
+### Creative Services
+
+We also create landing pages for campaigns and video edits for digital channels, helping businesses present their products and services clearly across platforms.
+
+## How We Work
+
+Our process is structured around the needs and scope of each project:
+
+1. **Discovery and planning** — Understand the goals, audience, requirements, and project scope.
+2. **Design and prototyping** — Shape the user experience and visual direction before development begins.
+3. **Development** — Build the agreed solution, including integrations and content systems where needed.
+4. **Testing and quality assurance** — Review functionality, device and browser behavior, and performance.
+5. **Launch** — Prepare deployment and help bring the finished project online.
+6. **Support and growth** — Continue with maintenance, updates, and improvements as needs change.
+
+## What Guides Our Work
+
+We aim to make every project useful to the people who will use it and aligned with the goals of the business behind it. That means clear communication, thoughtful design, quality checks, and decisions informed by data where it is available.
+
+We value practical solutions, dependable delivery, and long-term working relationships. Technology should fit the problem and be ready to evolve as a business grows.
+
+<h2 align="center">Explore</h2>
+
+<p align="center">
+  <a href="https://sujudigital.com/">Website</a> ·
+  <a href="https://sujudigital.com/services.php">Services</a> ·
+  <a href="https://sujudigital.com/portfolio.php">Portfolio</a> ·
+  <a href="https://sujudigital.com/contact-us.php">Contact</a>
+</p>
+
+<p align="center">
+  <strong>Email:</strong> <a href="mailto:info@sujudigital.com">info@sujudigital.com</a><br>
+  <strong>Phone:</strong> <a href="tel:+918800488702">+91 88004 88702</a><br>
+  <strong>Location:</strong> Gorakhpur, Uttar Pradesh, India · Serving clients worldwide
+</p>
 
 ---
 
